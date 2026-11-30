@@ -1,2 +1,8 @@
 # Evaluating-Adversarial-Attacks-on-an-Open-Source-Pretrained-Image-Classifier
 An evaluation of attacks on a popular and widely used open source image classifier called ResNet50. We subject this classifier, trained on the ImageNet database, to three main attack methods. The adversarial approaches covered in this repo include FGSM (Fast Gradient Sign Method), PGD (Projected Gradient Descent), and Adversarial Patch
+
+\begin{abstract}
+Image classifiers are being increasingly utilized for countless purposes across a multitude of industries. These classifiers are used to identify images with high precision for purposes of varying risk levels, including autonomous vehicles or visual surveillance. Despite the widespread roll-out of these new image identifying tools, their susceptibility to adversarial attacks still remains. We therefore conduct an evaluation of these attacks on a popular and widely used open source image classifier called ResNet50. We subject this classifier, trained on the ImageNet database, to three main attack methods. The adversarial approaches covered in this paper include FGSM (Fast Gradient Sign Method), PGD (Projected Gradient Descent), and Adversarial Patch. Using these approaches with varying epsilons and patch sizes, we analyze their effectiveness. The results produced display high effectiveness at successful image confusion, even with low epsilon value alterations imperceptible to the human eye, or perceptible patches transferable to the real world.
+
+A link to a GitHub repo containing all source code and raw data from each trial may be found here: 
+\end{abstract}
